@@ -250,7 +250,23 @@ nav {
   padding: 2rem 1rem; /* ← 左右の余白を少し詰める */
 }
 
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem; /* カード間の余白 */
+}
 
+@media (min-width: 768px) {
+  .card-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
 
 
